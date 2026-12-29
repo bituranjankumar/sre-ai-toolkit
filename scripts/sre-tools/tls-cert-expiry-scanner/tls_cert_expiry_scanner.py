@@ -133,7 +133,7 @@ def check_service(spec: dict, default_warning_days: int, default_critical_days: 
     try:
         expiry = fetch_cert_expiry(host, port, timeout)
     except (socket.timeout, socket.gaierror, ConnectionRefusedError, ssl.SSLError, ValueError, OSError) as exc:
-        return CheckResult(name, host, port, team, "ERROR", error=f"{type(exc).__name_]}: {exc}")
+        return CheckResult(name, host, port, team, "ERROR", error=f"{type(exc).__name__}: {exc}")
 
     days_remaining = (expiry - datetime.now(timezone.utc)).days
     status = classify(days_remaining, warning_days, critical_days)
