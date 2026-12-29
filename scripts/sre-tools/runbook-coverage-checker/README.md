@@ -19,7 +19,7 @@ start filling the gaps.
 ## Usage
 
 ```
-python3 runbook_coverage_checker.py specs/alerts.json --runbooks-dir ./runbooks
+python3 runbook_coverage_checker.py specs/mobility-platform-alerts.json --runbooks-dir ./runbooks
 ```
 
 ```
