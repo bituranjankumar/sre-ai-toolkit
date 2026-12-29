@@ -1,0 +1,57 @@
+[
+  {
+    "name": "NodeMemoryPressure",
+    "severity": "warning",
+    "team": "platform-engineering"
+  },
+  {
+    "name": "KafkaConsumerLagHigh",
+    "severity": "critical",
+    "team": "data-platform",
+    "runbook_url": "https://wiki.internal/runbooks/kafka-consumer-lag"
+  },
+  {
+    "name": "DriverMatchingQueueDepthHigh",
+    "severity": "warning",
+    "team": "mobility-platform"
+  },
+  {
+    "name": "PaymentGatewayErrorRateHigh",
+    "severity": "critical",
+    "team": "payments-platform",
+    "runbook_url": "https://wiki.internal/runbooks/payment-gateway-errors"
+  },
+  {
+    "name": "RidesDispatchLatencyHigh",
+    "severity": "critical",
+    "team": "mobility-platform",
+    "runbook_url": "https://wiki.internal/runbooks/rides-dispatch-latency"
+  },
+  {
+    "name": "RedisEvictionRateHigh",
+    "severity": "warning",
+    "team": "data-platform"
+  },
+  {
+    "name": "IngressCertExpirySoon",
+    "severity": "warning",
+    "team": "platform-engineering",
+    "runbook_url": "https://wiki.internal/runbooks/ingress-cert-expiry"
+  },
+  {
+    "name": "DriverOnboardingJobFailed",
+    "severity": "warning",
+    "team": "driver-experience"
+  },
+  {
+    "name": "SLOBurnRateHigh",
+    "severity": "critical",
+    "team": "platform-engineering",
+    "runbook_url": "https://wiki.internal/runbooks/slo-burn-rate"
+  },
+  {
+    "name": "EtcdDiskLatencyHigh",
+    "severity": "critical",
+    "team": "platform-engineering"
+  }
+]
