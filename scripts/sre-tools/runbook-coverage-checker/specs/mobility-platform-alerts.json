@@ -3,7 +3,7 @@
     "name": "KafkaConsumerLagHigh",
     "severity": "critical",
     "team": "data-platform",
-    "runbook_url": "https://wiki.grab-internal.com/runbooks/kafka-consumer-lag"
+    "runbook_url": "https://wiki.internal/runbooks/kafka-consumer-lag"
   },
   {
     "name": "PaymentGatewayTimeout",
@@ -14,7 +14,7 @@
     "name": "PaymentGatewayErrorRateHigh",
     "severity": "critical",
     "team": "payments-platform",
-    "runbook_url": "https://wiki.grab-internal.com/runbooks/payment-gateway-errors"
+    "runbook_url": "https://wiki.internal/runbooks/payment-gateway-errors"
   },
   {
     "name": "PodCrashLoopBackOff",
@@ -50,7 +50,7 @@
     "name": "SLOBurnRateHigh",
     "severity": "critical",
     "team": "platform-engineering",
-    "runbook_url": "https://wiki.grab-internal.com/runbooks/slo-burn-rate"
+    "runbook_url": "https://wiki.internal/runbooks/slo-burn-rate"
   },
   {
     "name": "IngressCertExpirySoon",

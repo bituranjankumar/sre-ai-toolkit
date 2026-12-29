@@ -14,7 +14,7 @@ Python 3.10+ · No external dependencies (stdlib only)
 
 ```bash
 export GITHUB_TOKEN=<your_pat>
-export GITHUB_REPO=grabpay/payment-gateway
+export GITHUB_REPO=acme-payments/payment-gateway
 ```
 
 PAT requires `repo` scope (or `actions:read` for organisation repos).

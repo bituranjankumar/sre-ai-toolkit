@@ -63,7 +63,7 @@ for a full example.
 ```json
 {
   "name": "payments-gateway",
-  "host": "payments-gw.internal.grab-mobility.com",
+  "host": "payments-gw.mobility.internal",
   "port": 8443,
   "team": "payments-platform",
   "critical_days": 5

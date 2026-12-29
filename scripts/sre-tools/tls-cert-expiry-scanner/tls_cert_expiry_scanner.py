@@ -35,8 +35,8 @@ Usage
 Inventory format (JSON)
 ------------------------
 [
-  {"name": "rides-dispatch-svc", "host": "dispatch.internal.grab-mobility.com", "port": 443, "team": "mobility-platform"},
-  {"name": "payments-gateway", "host": "payments-gw.internal.grab-mobility.com", "port": 8443, "team": "payments-platform", "critical_days": 3}
+  {"name": "rides-dispatch-svc", "host": "dispatch.mobility.internal", "port": 443, "team": "mobility-platform"},
+  {"name": "payments-gateway", "host": "payments-gw.mobility.internal", "port": 8443, "team": "payments-platform", "critical_days": 3}
 ]
 
 Only "name" and "host" are required. "port" defaults to 443. Per-service

@@ -14,7 +14,7 @@ where you suspect CI got slower but don't have hard numbers yet.
 
 Usage:
     export GITHUB_TOKEN=<your_pat>
-    export GITHUB_REPO=grabpay/payment-gateway   # owner/repo
+    export GITHUB_REPO=acme-payments/payment-gateway   # owner/repo
 
     # Option 1 — split on a deploy datetime
     export SPLIT_AT=2026-05-21T14:30:00Z
