@@ -8,14 +8,13 @@ A growing collection of scripts, tools, and real-world SRE/DevOps solutions — 
 
 ## 📂 Repository Structure
 
-\`\`\`
+```
 sre-ai-toolkit/
-├── scripts/
-│   ├── datadog/          # DataDog automation scripts
-│   ├── github-actions/   # GitHub Actions analysis scripts
-│   └── sre-tools/        # SRE observability and reliability tools
-└── linkedin-posts/       # Source content for LinkedIn posts
-\`\`\`
+└── scripts/
+    ├── datadog/          # DataDog automation scripts
+    ├── github-actions/   # GitHub Actions analysis scripts
+    └── sre-tools/        # SRE observability and reliability tools
+```
 
 ## 🗂️ Scripts
 
